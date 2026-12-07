@@ -1,0 +1,58 @@
+# macOS
+.DS_Store
+
+# Python environments and caches
+.venv/
+.test-venv/
+venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.hypothesis/
+.coverage
+htmlcov/
+
+# Credentials and sensitive files
+.env
+.env.*
+*.pem
+*.key
+*.p12
+*.pfx
+*.kubeconfig
+credentials.json
+secrets.json
+
+# Internal investigation material
+/logs/
+/targets/
+/accuknox/
+/veracode/
+/engineering-poc/parsers/
+/engineering-poc/contracts/backend/
+/engineering-poc/policies/veracode/
+/engineering-poc/runtime/
+/engineering-poc/transformed/
+
+# Raw logs and archives
+*.log
+*.tar
+*.tar.gz
+*.zip
+
+# Build outputs
+build/
+dist/
+*.egg-info/
+
+# Original and normalized investigation artifacts
+/engineering-poc/schema/v2/
+/engineering-poc/framework/fixtures/normalized/
+
+# Local policy runtime
+/engineering-poc/framework/fixtures/policies/
+
+# Local security scan output
+.secret-scan/
